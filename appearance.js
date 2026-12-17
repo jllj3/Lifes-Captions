@@ -215,3 +215,53 @@
         });
     });
 })();
+
+// Life's Captions — Shared website branding
+
+window.addEventListener("DOMContentLoaded", () => {
+
+    const brand = document.querySelector(
+        ".hero h1, nav a.brand"
+    );
+
+    if (!brand || brand.querySelector("img")) return;
+
+    const compact = brand.matches("a");
+    const size = compact ? 40 : 92;
+
+    // Application icon
+    const icon = new Image(size, size);
+    icon.alt = "";
+    icon.src = "icon.png";
+    icon.style.borderRadius = "25%";
+    icon.onerror = () => icon.remove();
+
+    // Adapt branding to the selected appearance
+    brand.style.color = "var(--text)";
+
+    if (compact) {
+
+        // Privacy page navigation
+        brand.style.display = "inline-flex";
+        brand.style.alignItems = "center";
+        icon.style.marginRight = "10px";
+
+    } else {
+
+        // Home and Support pages
+        brand.closest(".hero").style.padding = "28px 20px";
+
+        brand.style.letterSpacing = "-0.045em";
+        brand.style.lineHeight = "1.15";
+        brand.style.fontSize = "clamp(29px, 8vw, 58px)";
+
+        icon.style.display = "block";
+        icon.style.margin = "0 auto 12px";
+    }
+
+    // Two-tone Life's Captions wordmark
+    brand.innerHTML =
+        'Life’s&nbsp;<span style="color:var(--accent)">Captions</span>';
+
+    brand.prepend(icon);
+});
