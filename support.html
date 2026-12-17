@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support | Life’s Captions</title>
+<meta name="description" content="Help, troubleshooting and support for Life’s Captions on iPhone and iPad.">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+    background: #101722;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    background: #172232;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+a {
+    color: #70d9ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+select {
+    background: #26384d;
+    color: white;
+    border: 1px solid #6484a0;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(145deg,#10233c,#174b65);
+}
+
+h1 {
+    font-size: clamp(36px,6vw,58px);
+    margin: 10px 0;
+}
+
+h2 {
+    font-size: 30px;
+    color: #84e1ff;
+}
+
+.hero p {
+    font-size: 22px;
+    margin: 15px auto;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 35px 22px;
+}
+
+details {
+    background: #1b293b;
+    border: 1px solid #30445d;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+summary {
+    font-size: 21px;
+    font-weight: 600;
+    color: #84e1ff;
+    cursor: pointer;
+}
+
+details p {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.button {
+    display: inline-block;
+    background: #80ddff;
+    color: #102335;
+    padding: 14px 25px;
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: 600;
+    margin: 12px 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.contact {
+    text-align: center;
+    background: #1b293b;
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 40px;
+    font-size: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #172232;
+    overflow-wrap: anywhere;
+}
+
+.center { text-align: center; }
+
+:focus-visible {
+    outline: 3px solid #ffdb70;
+    outline-offset: 4px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<select id="language" aria-label="Language"
+        onchange="setLanguage(this.value)">
+    <option value="en">English</option>
+    <option value="es">Español</option>
+    <option value="fr">Français (Canada)</option>
+</select>
+
+<nav>
+    <a href="index.html" data-key="home">Home</a>
+    <a href="support.html" data-key="support"
+       aria-current="page">Support</a>
+    <a href="privacy.html" data-key="privacy">
+        Privacy Policy
+    </a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <h1>Life’s Captions</h1>
+    <p data-key="heading">Help &amp; Support</p>
+    <p data-key="intro">
+        We're here to help you stay connected.
+    </p>
+</section>
+
+<section class="container">
+
+<h2 class="center" data-key="faq">
+    Frequently Asked Questions
+</h2>
+
+<details>
+    <summary data-key="q1">
+        How do I start using Life’s Captions?
+    </summary>
+    <p data-key="a1">
+        Open Life’s Captions and grant microphone and
+        speech recognition permissions when requested.
+        Tap Start Listening and begin a conversation.
+        Spoken words will appear on your screen.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q2">
+        Why aren't captions appearing?
+    </summary>
+    <p data-key="a2">
+        Make sure listening is active. Open your device's
+        Settings, select Privacy &amp; Security, and check
+        both Microphone and Speech Recognition permissions.
+        Make sure Life’s Captions is enabled in both.
+        Check your internet connection and try restarting
+        the app.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q3">
+        How can I improve caption accuracy?
+    </summary>
+    <p data-key="a3">
+        Move your device closer to the person speaking.
+        Reduce background noise and encourage people to
+        speak clearly, one at a time. Make sure the
+        microphone is not covered or obstructed.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q4">
+        Can I make the text larger?
+    </summary>
+    <p data-key="a4">
+        Yes. Open the app's menu and use the text size
+        controls to select a comfortable reading size.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q5">
+        Can I use an external microphone?
+    </summary>
+    <p data-key="a5">
+        Compatible external microphones may help improve
+        speech recognition, especially in noisy environments
+        or when the speaker is farther away.
+        Connect the microphone and check the app's audio
+        settings before starting a conversation.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q6">
+        What does the microphone level indicator show?
+    </summary>
+    <p data-key="a6">
+        The microphone level indicator shows the strength
+        of the incoming audio. If there is little or no
+        movement while someone is speaking, check your
+        microphone selection, permissions and distance
+        from the speaker.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q7">
+        What is the I Need a Moment feature?
+    </summary>
+    <p data-key="a7">
+        This feature displays a message asking the other
+        person to pause while you finish reading the
+        captions. It helps you control the pace of
+        the conversation.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q8">
+        Can I save a conversation?
+    </summary>
+    <p data-key="a8">
+        Yes. Use the Save Conversation option to keep
+        a transcript for later reference. Respect the
+        privacy of others and obtain permission when
+        appropriate before saving conversations.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q9">
+        Does Life’s Captions require an internet connection?
+    </summary>
+    <p data-key="a9">
+        Speech recognition availability may depend on
+        your device, operating system and selected language.
+        An internet connection may be required for some
+        speech recognition services.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q10">
+        Which devices are supported?
+    </summary>
+    <p data-key="a10">
+        Life’s Captions is designed for iPhone and iPad.
+        Please refer to the App Store listing for the
+        minimum operating system requirements.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q11">
+        Are captions always accurate?
+    </summary>
+    <p data-key="a11">
+        Automatic speech recognition can make mistakes,
+        particularly with names, numbers, unfamiliar
+        terminology and background noise. Always confirm
+        important information, especially medical,
+        financial or emergency instructions.
+    </p>
+</details>
+
+<details>
+    <summary data-key="q12">
+        How do I report a problem or suggest a feature?
+    </summary>
+    <p data-key="a12">
+        Contact us using the email address below.
+        We welcome feedback and suggestions that help
+        make Life’s Captions easier to use.
+    </p>
+</details>
+
+<div class="contact">
+
+<h2 data-key="contactTitle">Contact Support</h2>
+
+<p data-key="contactText">
+    Still need assistance? Send us an email.
+</p>
+
+<a class="button"
+   href="mailto:lifescaptions.support@gmail.com?subject=Life%27s%20Captions%20Support">
+    lifescaptions.support@gmail.com
+</a>
+
+<p data-key="include">
+    When reporting a problem, please include:
+</p>
+
+<div style="text-align:left;max-width:500px;margin:auto;">
+<ul>
+    <li data-key="device">Your iPhone or iPad model</li>
+    <li data-key="os">Your iOS or iPadOS version</li>
+    <li data-key="version">Your Life’s Captions version</li>
+    <li data-key="problem">A description of the problem</li>
+    <li data-key="steps">Steps to reproduce the problem</li>
+</ul>
+</div>
+
+<p data-key="warning">
+    Please do not include passwords, private conversation
+    transcripts or other sensitive personal information.
+</p>
+
+</div>
+
+</section>
+</main>
+
+<footer>
+    <p>Life’s Captions</p>
+
+    <p>
+        <a href="index.html" data-key="home">Home</a>
+        &nbsp; | &nbsp;
+        <a href="privacy.html" data-key="privacy">
+            Privacy Policy
+        </a>
+    </p>
+
+    <p>© 2026 John Love</p>
+</footer>
+
+<script>
+const translations = {
+
+es: {
+    home: "Inicio",
+    support: "Soporte",
+    privacy: "Política de privacidad",
+    heading: "Ayuda y soporte",
+    intro: "Estamos aquí para ayudarte a mantenerte conectado.",
+    faq: "Preguntas frecuentes",
+
+    q1: "¿Cómo empiezo a usar Life’s Captions?",
+    a1: "Abre Life’s Captions y permite el acceso al micrófono y al reconocimiento de voz cuando se te solicite. Toca el botón para comenzar a escuchar e inicia una conversación. Las palabras aparecerán en la pantalla.",
+
+    q2: "¿Por qué no aparecen los subtítulos?",
+    a2: "Verifica que la función de escucha esté activa. Abre Configuración, selecciona Privacidad y seguridad y revisa los permisos de Micrófono y Reconocimiento de voz. Asegúrate de que Life’s Captions esté habilitada en ambos. Verifica tu conexión a internet y reinicia la aplicación.",
+
+    q3: "¿Cómo puedo mejorar la precisión de los subtítulos?",
+    a3: "Acerca el dispositivo a la persona que está hablando. Reduce el ruido de fondo y procura que las personas hablen claramente y de una en una. Asegúrate de que el micrófono no esté cubierto.",
+
+    q4: "¿Puedo aumentar el tamaño del texto?",
+    a4: "Sí. Abre el menú de la aplicación y utiliza los controles del tamaño del texto para elegir un tamaño cómodo para leer.",
+
+    q5: "¿Puedo usar un micrófono externo?",
+    a5: "Los micrófonos externos compatibles pueden mejorar el reconocimiento de voz, especialmente en lugares ruidosos o cuando la persona está lejos. Conecta el micrófono y revisa la configuración de audio antes de comenzar.",
+
+    q6: "¿Qué muestra el indicador del nivel del micrófono?",
+    a6: "Muestra la intensidad del audio recibido. Si hay poco o ningún movimiento cuando alguien habla, revisa el micrófono seleccionado, los permisos y la distancia a la persona que habla.",
+
+    q7: "¿Qué es la función Necesito un momento?",
+    a7: "Esta función muestra un mensaje para pedirle a la otra persona que haga una pausa mientras terminas de leer los subtítulos. Te ayuda a controlar el ritmo de la conversación.",
+
+    q8: "¿Puedo guardar una conversación?",
+    a8: "Sí. Utiliza la opción Guardar conversación para conservar una transcripción y consultarla más adelante. Respeta la privacidad de los demás y solicita permiso cuando corresponda.",
+
+    q9: "¿Life’s Captions necesita conexión a internet?",
+    a9: "La disponibilidad del reconocimiento de voz puede depender del dispositivo, del sistema operativo y del idioma seleccionado. Algunos servicios pueden requerir conexión a internet.",
+
+    q10: "¿Qué dispositivos son compatibles?",
+    a10: "Life’s Captions está diseñada para iPhone y iPad. Consulta los requisitos mínimos del sistema operativo en la App Store.",
+
+    q11: "¿Los subtítulos siempre son correctos?",
+    a11: "El reconocimiento automático de voz puede cometer errores, especialmente con nombres, números, términos poco conocidos y ruido de fondo. Confirma siempre la información importante, especialmente las indicaciones médicas, financieras o de emergencia.",
+
+    q12: "¿Cómo puedo informar de un problema o sugerir una función?",
+    a12: "Escríbenos al correo electrónico que aparece a continuación. Agradecemos tus comentarios y sugerencias para mejorar Life’s Captions.",
+
+    contactTitle: "Contactar con soporte",
+    contactText: "¿Todavía necesitas ayuda? Envíanos un correo electrónico.",
+    include: "Al informar de un problema, incluye lo siguiente:",
+    device: "Modelo de tu iPhone o iPad",
+    os: "Versión de iOS o iPadOS",
+    version: "Versión de Life’s Captions",
+    problem: "Descripción del problema",
+    steps: "Pasos para reproducir el problema",
+    warning: "No incluyas contraseñas, transcripciones de conversaciones privadas ni información personal confidencial."
+},
+
+fr: {
+    home: "Accueil",
+    support: "Assistance",
+    privacy: "Politique de confidentialité",
+    heading: "Aide et assistance",
+    intro: "Nous sommes là pour vous aider à garder le contact.",
+    faq: "Foire aux questions",
+
+    q1: "Comment commencer à utiliser Life’s Captions?",
+    a1: "Ouvrez Life’s Captions et autorisez l’accès au microphone et à la reconnaissance vocale lorsque vous y êtes invité. Touchez le bouton pour commencer l’écoute et engagez une conversation. Les paroles apparaîtront à l’écran.",
+
+    q2: "Pourquoi les sous-titres ne s’affichent-ils pas?",
+    a2: "Vérifiez que l’écoute est activée. Ouvrez Réglages, sélectionnez Confidentialité et sécurité et vérifiez les autorisations du microphone et de la reconnaissance vocale. Assurez-vous que Life’s Captions est activée pour les deux. Vérifiez votre connexion Internet et redémarrez l’application.",
+
+    q3: "Comment améliorer la précision des sous-titres?",
+    a3: "Rapprochez votre appareil de la personne qui parle. Réduisez le bruit ambiant et demandez aux personnes de parler clairement, une à la fois. Assurez-vous que le microphone n’est pas obstrué.",
+
+    q4: "Puis-je agrandir le texte?",
+    a4: "Oui. Ouvrez le menu de l’application et utilisez les commandes de taille du texte pour choisir une taille qui facilite la lecture.",
+
+    q5: "Puis-je utiliser un microphone externe?",
+    a5: "Les microphones externes compatibles peuvent améliorer la reconnaissance vocale, surtout dans les environnements bruyants ou lorsque la personne qui parle est éloignée. Branchez le microphone et vérifiez les réglages audio avant de commencer.",
+
+    q6: "Qu’indique l’indicateur de niveau du microphone?",
+    a6: "Il indique l’intensité du signal audio reçu. Si l’indicateur bouge peu ou pas pendant que quelqu’un parle, vérifiez le microphone sélectionné, les autorisations et la distance entre le microphone et la personne.",
+
+    q7: "À quoi sert la fonction J’ai besoin d’un moment?",
+    a7: "Cette fonction affiche un message demandant à l’autre personne de faire une pause pendant que vous terminez de lire les sous-titres. Elle vous aide à gérer le rythme de la conversation.",
+
+    q8: "Puis-je enregistrer une conversation?",
+    a8: "Oui. Utilisez l’option Enregistrer la conversation pour conserver une transcription que vous pourrez consulter plus tard. Respectez la vie privée des autres et demandez leur permission lorsque cela est approprié.",
+
+    q9: "Life’s Captions nécessite-t-elle une connexion Internet?",
+    a9: "La disponibilité de la reconnaissance vocale peut dépendre de votre appareil, de votre système d’exploitation et de la langue sélectionnée. Certains services peuvent nécessiter une connexion Internet.",
+
+    q10: "Quels appareils sont compatibles?",
+    a10: "Life’s Captions est conçue pour iPhone et iPad. Consultez la fiche de l’App Store pour connaître la configuration minimale requise.",
+
+    q11: "Les sous-titres sont-ils toujours exacts?",
+    a11: "La reconnaissance vocale automatique peut faire des erreurs, surtout avec les noms, les nombres, les termes inhabituels et le bruit ambiant. Confirmez toujours les renseignements importants, particulièrement les consignes médicales, financières ou d’urgence.",
+
+    q12: "Comment signaler un problème ou suggérer une fonctionnalité?",
+    a12: "Écrivez-nous à l’adresse courriel ci-dessous. Vos commentaires et suggestions nous aideront à améliorer Life’s Captions.",
+
+    contactTitle: "Communiquer avec l’assistance",
+    contactText: "Vous avez encore besoin d’aide? Envoyez-nous un courriel.",
+    include: "Lorsque vous signalez un problème, veuillez inclure les renseignements suivants :",
+    device: "Le modèle de votre iPhone ou iPad",
+    os: "Votre version d’iOS ou d’iPadOS",
+    version: "Votre version de Life’s Captions",
+    problem: "Une description du problème",
+    steps: "Les étapes pour reproduire le problème",
+    warning: "Veuillez ne pas inclure de mots de passe, de transcriptions de conversations privées ni de renseignements personnels confidentiels."
+}
+
+};
+
+const english = {};
+
+document.querySelectorAll("[data-key]").forEach(element => {
+    english[element.dataset.key] = element.textContent.trim();
+});
+
+function setLanguage(lang) {
+    const dictionary = translations[lang] || english;
+
+    document.querySelectorAll("[data-key]").forEach(element => {
+        const key = element.dataset.key;
+        element.textContent = dictionary[key] || english[key];
+    });
+
+    document.documentElement.lang =
+        lang === "fr" ? "fr-CA" : lang;
+
+    document.getElementById("language").value = lang;
+
+    document.title = dictionary.support + " | Life’s Captions";
+
+    try {
+        localStorage.setItem("lc-language", lang);
+    } catch (error) {}
+}
+
+let preferredLanguage;
+
+try {
+    preferredLanguage = localStorage.getItem("lc-language");
+} catch (error) {}
+
+if (!preferredLanguage) {
+    preferredLanguage = navigator.language.split("-")[0];
+}
+
+setLanguage(
+    ["en", "es", "fr"].includes(preferredLanguage)
+    ? preferredLanguage : "en"
+);
+</script>
+
+</body>
+</html>
