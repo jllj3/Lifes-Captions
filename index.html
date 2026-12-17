@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life’s Captions</title>
+<meta name="description" content="Real-time speech-to-text captions for everyday conversations on iPhone and iPad.">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+    background: #101722;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    background: #172232;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+a {
+    color: #70d9ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+select {
+    background: #26384d;
+    color: white;
+    border: 1px solid #6484a0;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(145deg,#10233c,#174b65);
+}
+
+h1 {
+    font-size: clamp(38px,7vw,68px);
+    margin: 10px 0;
+}
+
+h2 {
+    font-size: 30px;
+    color: #84e1ff;
+}
+
+.hero p {
+    font-size: 23px;
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 40px 22px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit,minmax(min(280px,100%),1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1b293b;
+    border: 1px solid #30445d;
+    border-radius: 18px;
+    padding: 25px;
+}
+
+.card h3 {
+    color: #84e1ff;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.card p {
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background: #80ddff;
+    color: #102335;
+    padding: 14px 30px;
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: 600;
+    margin: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #172232;
+    overflow-wrap: anywhere;
+}
+
+.center { text-align: center; }
+</style>
+</head>
+
+<body>
+
+<header>
+<select id="language" aria-label="Language"
+        onchange="setLanguage(this.value)">
+    <option value="en">English</option>
+    <option value="es">Español</option>
+    <option value="fr">Français (Canada)</option>
+</select>
+
+<nav>
+    <a href="index.html" data-key="home">Home</a>
+    <a href="support.html" data-key="support">Support</a>
+    <a href="privacy.html" data-key="privacy">Privacy Policy</a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <h1>Life’s Captions</h1>
+    <p data-key="tagline">
+        Stay connected to the conversations that matter.
+    </p>
+    <p data-key="intro">
+        Real-time speech-to-text captions for iPhone and iPad.
+    </p>
+</section>
+
+<section class="container">
+
+<h2 class="center" data-key="features">
+    Designed for everyday conversations
+</h2>
+
+<div class="features">
+
+<div class="card">
+    <h3 data-key="liveTitle">Live Captions</h3>
+    <p data-key="liveText">
+        See spoken words appear on your screen in real time.
+    </p>
+</div>
+
+<div class="card">
+    <h3 data-key="sizeTitle">Adjustable Text Size</h3>
+    <p data-key="sizeText">
+        Choose a comfortable text size for easier reading.
+    </p>
+</div>
+
+<div class="card">
+    <h3 data-key="momentTitle">I Need a Moment</h3>
+    <p data-key="momentText">
+        Display a message asking someone to pause
+        while you catch up.
+    </p>
+</div>
+
+<div class="card">
+    <h3 data-key="saveTitle">Save Conversations</h3>
+    <p data-key="saveText">
+        Save important conversations to review later.
+    </p>
+</div>
+
+<div class="card">
+    <h3 data-key="micTitle">Microphone Controls</h3>
+    <p data-key="micText">
+        Adjust microphone settings to suit your surroundings.
+    </p>
+</div>
+
+<div class="card">
+    <h3 data-key="languageTitle">Multiple Languages</h3>
+    <p data-key="languageText">
+        Available in English, Spanish and Canadian French.
+    </p>
+</div>
+
+</div>
+</section>
+
+<section class="container center">
+    <h2 data-key="helpTitle">Need Help?</h2>
+
+    <p data-key="helpText">
+        We're here to help you get the most
+        out of Life’s Captions.
+    </p>
+
+    <a class="button" href="support.html"
+       data-key="contact">
+       Get Support
+    </a>
+</section>
+
+</main>
+
+<footer>
+    <p>Life’s Captions</p>
+
+    <p>
+        <a href="mailto:lifescaptions.support@gmail.com">
+        lifescaptions.support@gmail.com
+        </a>
+    </p>
+
+    <p>
+        <a href="privacy.html" data-key="privacy">
+        Privacy Policy
+        </a>
+    </p>
+
+    <p>© 2026 John Love</p>
+</footer>
+
+<script>
+const translations = {
+    es: {
+        home: "Inicio",
+        support: "Soporte",
+        privacy: "Política de privacidad",
+        tagline: "Mantente conectado con las conversaciones que importan.",
+        intro: "Subtítulos de voz a texto en tiempo real para iPhone y iPad.",
+        features: "Diseñada para las conversaciones de todos los días",
+        liveTitle: "Subtítulos en vivo",
+        liveText: "Lee en tu pantalla lo que se dice en tiempo real.",
+        sizeTitle: "Tamaño de texto ajustable",
+        sizeText: "Elige un tamaño de texto cómodo para facilitar la lectura.",
+        momentTitle: "Necesito un momento",
+        momentText: "Muestra un mensaje para pedir una pausa mientras terminas de leer.",
+        saveTitle: "Guardar conversaciones",
+        saveText: "Guarda conversaciones importantes para consultarlas después.",
+        micTitle: "Controles del micrófono",
+        micText: "Ajusta el micrófono según el entorno.",
+        languageTitle: "Varios idiomas",
+        languageText: "Disponible en inglés, español y francés canadiense.",
+        helpTitle: "¿Necesitas ayuda?",
+        helpText: "Estamos aquí para ayudarte a aprovechar Life’s Captions.",
+        contact: "Obtener ayuda"
+    },
+
+    fr: {
+        home: "Accueil",
+        support: "Assistance",
+        privacy: "Politique de confidentialité",
+        tagline: "Gardez le contact grâce aux conversations qui comptent.",
+        intro: "Sous-titrage de la parole en temps réel pour iPhone et iPad.",
+        features: "Conçue pour les conversations de tous les jours",
+        liveTitle: "Sous-titres en direct",
+        liveText: "Voyez les paroles apparaître à l’écran en temps réel.",
+        sizeTitle: "Taille du texte ajustable",
+        sizeText: "Choisissez une taille de texte qui facilite la lecture.",
+        momentTitle: "J’ai besoin d’un moment",
+        momentText: "Affichez un message pour demander une pause pendant que vous terminez votre lecture.",
+        saveTitle: "Enregistrer les conversations",
+        saveText: "Enregistrez les conversations importantes pour les consulter plus tard.",
+        micTitle: "Réglages du microphone",
+        micText: "Adaptez les réglages du microphone à votre environnement.",
+        languageTitle: "Plusieurs langues",
+        languageText: "Disponible en anglais, en espagnol et en français canadien.",
+        helpTitle: "Besoin d’aide?",
+        helpText: "Nous sommes là pour vous aider à profiter de Life’s Captions.",
+        contact: "Obtenir de l’aide"
+    }
+};
+
+const english = {};
+
+document.querySelectorAll("[data-key]").forEach(element => {
+    english[element.dataset.key] = element.textContent.trim();
+});
+
+function setLanguage(lang) {
+    const dictionary = translations[lang] || english;
+
+    document.querySelectorAll("[data-key]").forEach(element => {
+        const key = element.dataset.key;
+        element.textContent = dictionary[key] || english[key];
+    });
+
+    document.documentElement.lang =
+        lang === "fr" ? "fr-CA" : lang;
+
+    document.getElementById("language").value = lang;
+
+    try {
+        localStorage.setItem("lc-language", lang);
+    } catch (error) {}
+}
+
+let preferredLanguage;
+
+try {
+    preferredLanguage = localStorage.getItem("lc-language");
+} catch (error) {}
+
+if (!preferredLanguage) {
+    preferredLanguage = navigator.language.split("-")[0];
+}
+
+setLanguage(
+    ["en", "es", "fr"].includes(preferredLanguage)
+    ? preferredLanguage : "en"
+);
+</script>
+
+</body>
+</html>
